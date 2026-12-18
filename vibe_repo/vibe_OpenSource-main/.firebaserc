@@ -1,0 +1,21 @@
+{
+  "projects": {
+    "default": "vibe-5b35a"
+  },
+  "targets": {
+    "vibe-5b35a": {
+      "hosting": {
+        "staging": [
+          "vibe-staging-63abb"
+        ],
+        "production": [
+          "vibe-5b35a"
+        ],
+        "v3": [
+          "vibe-5b35a-v3"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
